@@ -36,7 +36,7 @@ Once the sketch is completed, the Inspect feature is used to measure and verify 
 6. Finalizing the Sketch
 
 After completing the sketch and checking all the required dimensions, the Finish Sketch option is selected. This finalizes the 2D drawing and closes the sketching workspace. The completed sketch is now ready for the next stage of the modelling process. This step ensures that the required drawing is properly completed before applying the 3D modelling features.
-<img width="212" height="192" alt="Screenshot 2026-11-30 120210" src="https://github.com/user-attachments/assets/433aa093-5350-4fbb-999b-4e95bd68c082" />
+
 
 7. Converting the Sketch into a 3D Model Using Extrude
 
